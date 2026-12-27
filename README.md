@@ -23,6 +23,3 @@ Open the address shown in the terminal (usually http://localhost:5173).
 ```bash
 npm run build
 ```
-
-## Live demo
-https://faizal1971mohamed-gif.github.io/react-components-practice/
